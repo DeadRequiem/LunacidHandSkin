@@ -37,3 +37,7 @@ In terms of 'Point Filtering' the game is unfiltered, so the mod forces this ont
 Alpha is cutout. The material runs clip with cuttoff: 0.5, so anything under 50% alpha disappears entirely; i.e. there is no partial transparency.
 
 All weapons share *one* HAND texture. Although it would be possible to apply a different texture for every weapons HAND, this does not.
+
+<img width="50%" alt="1" src="https://github.com/user-attachments/assets/fee2928f-813e-4820-a34e-bf0fe7157055" />
+<img width="50%" alt="2" src="https://github.com/user-attachments/assets/5f6d7d26-3183-41bb-be69-e289603a9191" />
+
