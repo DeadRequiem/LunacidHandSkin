@@ -30,7 +30,7 @@ Finally it applies the assigned texture to the material.
 
 Weapon_scr is fired every time a weapon is equipped or re-equipped, so for every equip repeats step 4 onto the changed weapon.
 Elsewise Unity would reload the assets and revert them back to default (Still, probably will happen. Who knows.)
----
+
 ## Additional context notes
 The default hand texture is 128x128, and although other sizes can and will load, they won't match the rest of the game.
 In terms of 'Point Filtering' the game is unfiltered, so the mod forces this onto your texture as well. What this means is that soft-gradients won't survive when loaded.
