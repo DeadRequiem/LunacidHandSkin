@@ -26,7 +26,7 @@ Discover -> Dump -> Load -> Apply
 It first discovers the weapon's renderers, find the one whose sharedMaterial is named Hand_mat, caches the material and caches it's current texture as the original
 Then, if .BaseTex/HAND2_D.png isn't there, it writes it. The game's texture is imported with isReadable: 0, so it can't be read directly; it gets blitted into a temp RenderTexture, read back into a fresh readable texture and encoded to a PNG.
 Next, if Enable is set to 'true' and ImageName is filled in with a valid filename it reads from .UserTex
-Finally it applys the assigned texture to the material.
+Finally it applies the assigned texture to the material.
 
 Weapon_scr is fired every time a weapon is equipped or re-equipped, so for every equip repeats step 4 onto the changed weapon.
 Elsewise Unity would reload the assets and revert them back to default (Still, probably will happen. Who knows.)
@@ -34,6 +34,6 @@ Elsewise Unity would reload the assets and revert them back to default (Still, p
 ## Additional context notes
 The default hand texture is 128x128, and although other sizes can and will load, they won't match the rest of the game.
 In terms of 'Point Filtering' the game is unfiltered, so the mod forces this onto your texture as well. What this means is that soft-gradients won't survive when loaded.
-Alpha is cutout. The material runs clip with cuttof: 0.5, so anything under 50% alpha disappears entirely; ie there is no partial transparency.
+Alpha is cutout. The material runs clip with cuttoff: 0.5, so anything under 50% alpha disappears entirely; i.e. there is no partial transparency.
 
-All weapons share *one* HAND texture. Although it would be possible to apply a different texture for every weapons HAND, this does not. 
+All weapons share *one* HAND texture. Although it would be possible to apply a different texture for every weapons HAND, this does not.
